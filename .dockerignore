@@ -1,0 +1,4 @@
+.env
+sales.db
+agent.log
+__pycache__/
